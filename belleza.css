@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #e60000;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.caballos {
+    background: url(https://th.bing.com/th/id/R.8005b3cb196f5398223c1ca2795f7b86?rik=wQOJlNYnde1qBg&riu=http%3a%2f%2fjardineriapro.com%2fimg%2fpasto1.jpg&ehk=XEhJbtgNT6H3PsamHTG1QA9AtMzvghC7F%2bgott5Pfas%3d&risl=&pid=ImgRaw&r=0) no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 5rem 2rem;
+    position: relative;
+}
+
+.caballos::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.caballos-contenido {
+    position: relative;
+    z-index: 1;
+}
+
+.caballos h1 {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.caballos p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+
+.btn {
+    background-color: #ffffff;
+    color: #e60000;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #ddd;
+}
+
+.inventario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 3rem 2rem;
+}
+
+.carta {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.carta:hover {
+    transform: translateY(-10px);
+}
+
+.carta img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: transform 0.3s;
+}
+
+.carta img:hover {
+    transform: scale(1.05);
+}
+
+.carta h2 {
+    margin-bottom: 0.5rem;
+}
+
+.carta a {
+    color: #e60000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
